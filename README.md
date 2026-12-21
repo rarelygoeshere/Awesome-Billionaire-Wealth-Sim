@@ -40,7 +40,6 @@ A curated list of interactive websites, browser games, and data visualizations t
 
 *Scroll-driven visualizations, calculators, and interactive essays that put extreme wealth into perspective.*
 
-- **[Wealth, shown to scale (1-Pixel Wealth)](https://mkorostoff.github.io/1-pixel-wealth/)** — Landmark horizontal scroll visualization where 10 pixels equal $5 million, illustrating Jeff Bezos’s wealth and the combined wealth of the 400 richest Americans. By [Matt Korostoff](https://github.com/MKorostoff/1-pixel-wealth).
 - **[Pixel Wealth](https://evolving-thoughts.github.io/pixel-wealth/)** — Bilingual (English and German) true-scale scroll visualization inspired by *1-Pixel Wealth*, updated with 2026 Forbes billionaire data where one pixel equals $1,000. By [Evolving-Thoughts](https://github.com/Evolving-Thoughts/pixel-wealth).
 - **[How Rich Is a Billionaire, Really?](https://www.thehowpage.com/economics/billionaire-wealth)** — Scroll-driven interactive data story with a live earnings ticker, a $1 billion scroll track, national GDP comparisons, and perceived-vs-actual wealth distribution charts. By [TheHowPage](https://www.thehowpage.com/).
 - **[How Rich is Elon Musk?](https://engaging-data.com/how-rich-is-elon-musk/)** — Configurable pixel-scale horizontal scrolling visualization comparing Elon Musk’s Bloomberg Billionaires Index net worth against household incomes, worker salaries, corporate revenues, and national GDPs. By [Engaging Data](https://engaging-data.com/).
